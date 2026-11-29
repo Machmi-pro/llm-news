@@ -2702,6 +2702,186 @@
     },
     {
       "vendor": "Anthropic",
+      "title": "Turn artifacts into Mac and Windows apps",
+      "summary": "Contents What installed apps can do Permissions Getting started Starting today, you can use Claude artifacts to create, run, and share desktop apps. The \"Install as app\" feature is rolling out in beta in Claude for Mac and Windows. When an artifact is installed as a Mac or Windows app, it gets its own icon and opens in its own window instead of inside Claude. You can share it with others, and it needs your permission before it can interact with your computer. You choose how much to allow. Each a",
+      "date_guess": "2026-11-24",
+      "source": "https://claude.com/resources/articles/install-as-app",
+      "hash": "c4ec1a636dc501ff",
+      "fetched_at": "2026-11-29T15:46:12.439513+00:00"
+    },
+    {
+      "vendor": "Anthropic",
+      "title": "MCP servers can now ship skills, run tasks, and more with Claude",
+      "summary": "Contents Ship expertise alongside tools with Skills over MCP MCP servers can now take on long-running, interactive work with Claude Add support to your plugins today Built on stronger foundations for connecting agents in production Thank you to the MCP community Skills over MCP is now in public beta in Claude, so MCP servers can ship skills alongside their tools. We're also giving servers ways to handle longer, more interactive work with Claude: Tasks and Elicitation are now generally available,",
+      "date_guess": "2026-11-24",
+      "source": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+      "hash": "ee5217dd7978ac1d",
+      "fetched_at": "2026-11-29T15:46:12.439814+00:00"
+    },
+    {
+      "vendor": "Anthropic",
+      "title": "Zero data retention with Enterprise Frontier Safeguards is now in beta",
+      "summary": "Over the past few months, we've been developing Enterprise Frontier Safeguards (EFS) for our business customers. EFS provides state-of-the-art detection of sophisticated misuse, while remaining compatible with zero data retention (ZDR): neither Anthropic nor any cloud providers retain enterprises' data. Since we announced EFS in September , we've been developing it further with over 100 of our customers—including a quarter of the Fortune 100 and many companies in industries with strict rules on ",
+      "date_guess": "2026-11-23",
+      "source": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
+      "hash": "3b9595bdb31c6248",
+      "fetched_at": "2026-11-29T15:46:12.440253+00:00"
+    },
+    {
+      "vendor": "Anthropic",
+      "title": "Introducing Claude Ship",
+      "summary": "Anyone who has opened a pull request knows how this goes. They start on the next thing, and then the review comes back. So they stop, dig back into the old code, push a fix, and wait for the review to run again. Then they go find someone to approve it. There's a good reason it works this way. Most teams want a person to approve every change, and that's easy to keep up with when people write every line. But a lot of developers build with agents now. On the Claude Code team, Claude writes most of ",
+      "date_guess": "2026-11-23",
+      "source": "https://claude.com/resources/articles/introducing-claude-ship",
+      "hash": "01c4f2cd057cc281",
+      "fetched_at": "2026-11-29T15:46:12.440619+00:00"
+    },
+    {
+      "vendor": "Anthropic",
+      "title": "The enterprise guide to securing coding agents",
+      "summary": "Shipping fast and secure Coding agents likely write code and open pull requests at your organization already. For many leading enterprises, they are reviewing, testing, and merging it too. For example, after standardizing on Claude Code across its engineering organization, Salesforce ¹ reported : 79% more pull requests merged per developer at Salesforce 5% fewer total incidents at Salesforce As agents do more, technical and security leaders must mitigate risks like prompt injection and privilege",
+      "date_guess": "2026-11-23",
+      "source": "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents",
+      "hash": "4d1c6fe87cc3e58c",
+      "fetched_at": "2026-11-29T15:46:12.442497+00:00"
+    },
+    {
+      "vendor": "Anthropic",
+      "title": "KPMG's Todd Lohr on AI when your data is also your clients' data",
+      "summary": "Contents Why did KPMG decide to work with Anthropic? What are frontier models changing about your business right now? More capability means more value, but also more potential for misuse. How do you weigh the two? KPMG had an early look at Enterprise Frontier Safeguards. What was your reaction? What will Enterprise Frontier Safeguards let you do that you couldn't before? How will the automated misuse review in Enterprise Frontier Safeguards fit with KPMG's own Trusted AI program and risk process",
+      "date_guess": "2026-11-23",
+      "source": "https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data",
+      "hash": "1b666510f855d595",
+      "fetched_at": "2026-11-29T15:46:12.442954+00:00"
+    },
+    {
+      "vendor": "Anthropic",
+      "title": "Linked billing on the Claude Platform",
+      "summary": "Contents A more secure alternative to sharing API keys Platforms can offer Claude to customers without building the billing Customers get more visibility and control Getting started Today we're introducing linked billing on the Claude Platform in beta. Third-party platforms, such as coding agents and workflow automation tools, can let their end customers pay for Claude API usage without sharing an API key. End customers keep their existing Anthropic billing and set their own spend limits, and pl",
+      "date_guess": "2026-11-17",
+      "source": "https://claude.com/resources/articles/linked-billing-on-claude-platform",
+      "hash": "7eb1e4370ee2779e",
+      "fetched_at": "2026-11-29T15:46:12.443504+00:00"
+    },
+    {
+      "vendor": "Anthropic",
+      "title": "The Claude Tag guide for startups",
+      "summary": "Startups frequently work at a fast pace with lean teams wearing many hats. In many ways, Claude Tag (beta) is suited for how startups work. You @Claude to a Slack channel where your context lives, add connectors, and have your team assign and steer tasks together. For startup teams new to using Claude Tag, one of the most frequent questions is “which channels should I add Claude to first?” To help answer it, we spoke with eight high growth startups to see how Claude Tag works inside their teams.",
+      "date_guess": "2026-11-13",
+      "source": "https://claude.com/resources/articles/claude-tag-guide-for-startups",
+      "hash": "b59c2f2addfe4fc0",
+      "fetched_at": "2026-11-29T15:46:12.444898+00:00"
+    },
+    {
+      "vendor": "Anthropic",
+      "title": "Building always-on agents",
+      "summary": "Contents The cycle behind the always-on agent The core primitives How everything fits together Acknowledgements Over the past few months, we’ve seen a resurgence of always-on agents. Always-on agents are stateful and proactive, meaning they manage context across sessions and take actions without direct supervision. Underneath, they run on the same core loop as other agents. The difference is the surrounding architecture, which is built from primitives that control when the agents wake up, what c",
+      "date_guess": "2026-11-13",
+      "source": "https://claude.com/resources/articles/building-always-on-agents",
+      "hash": "ae1831846bdd2942",
+      "fetched_at": "2026-11-29T15:46:12.445521+00:00"
+    },
+    {
+      "vendor": "Anthropic",
+      "title": "Using Claude Opus 5.5 as your daily driver for knowledge work",
+      "summary": "Contents Opus 5.5 does its best work on documents, research, finance, and charts Getting more out of Opus 5.5 Testing Opus 5.5 on a demo project Try Opus 5.5 on your own work Claude Opus 5.5 is now the default model in Claude on Pro, Max, Ultra, and Team plans. We recommend it as your daily driver for knowledge work, meaning the model you leave selected when you work with Claude on research, analysis, and writing or producing memos, reports, spreadsheets, and decks. If you or your team have been",
+      "date_guess": "2026-11-12",
+      "source": "https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work",
+      "hash": "fd6ae12961207172",
+      "fetched_at": "2026-11-29T15:46:12.446119+00:00"
+    },
+    {
+      "vendor": "Anthropic",
+      "title": "Introducing Claude Meetings",
+      "summary": "Contents What it looks like Security and privacy Getting started Claude can now join your video calls as a visible participant, follow the conversation and start on work during the meeting. Claude Meetings is now in beta. Your team can ask Claude questions during the meeting, out loud or in chat. By default, Claude answers in writing, and it can use your connected tools with your permission. Claude also works with you live to build docs, whiteboards (opens in new tab) , or other artifacts, while",
+      "date_guess": "2026-11-12",
+      "source": "https://claude.com/resources/articles/claude-meetings",
+      "hash": "f3487ef651da4c3a",
+      "fetched_at": "2026-11-29T15:46:12.446332+00:00"
+    },
+    {
+      "vendor": "Anthropic",
+      "title": "Introducing Claude for Manufacturing",
+      "summary": "Contents Skills built for manufacturers Connectors to manufacturing systems Making changes in Infor with Claude Manufacturing teams stay in control How to get started Today we’re launching Claude for Manufacturing (opens in new tab) , a plugin (opens in new tab) that includes skills (opens in new tab) for work from pricing a new job to diagnosing a stopped machine. An estimator can now have Claude read a customer’s request, compare costs on similar jobs, and draft the quote. The plugin works fro",
+      "date_guess": "2026-11-12",
+      "source": "https://claude.com/resources/articles/claude-for-manufacturing",
+      "hash": "0b3430ec1458f947",
+      "fetched_at": "2026-11-29T15:46:12.446601+00:00"
+    },
+    {
+      "vendor": "Anthropic",
+      "title": "J. Crew brings its signature approach to styling to life with Claude",
+      "summary": "Contents How it's built What's next Online, shopping usually happens one product at a time, so a customer who finds a sweater has to search again for the pants and shoes that go with it. To change that, J.Crew today launched Style Advisor, an AI stylist on JCrew.com (opens in new tab) that helps customers shop by complete outfit. J.Crew’s team built it with Claude Code (opens in new tab) using multiple Claude models, from Fable to Haiku, each matched to the work it does best. It is available now",
+      "date_guess": "2026-11-12",
+      "source": "https://claude.com/resources/articles/j-crew-style-advisor-with-claude",
+      "hash": "06d04a84afeefa70",
+      "fetched_at": "2026-11-29T15:46:12.446807+00:00"
+    },
+    {
+      "vendor": "Anthropic",
+      "title": "Operate Claude Managed Agents inside your security perimeter",
+      "summary": "Contents Run your agent control plane in your own environment Designed for agent security Get started Self-hosted Claude Managed Agents is now available in private beta. Developers can build agents that work directly in their company's code and internal systems, and run those agents in their own environment. Self-hosting is a new way to run Managed Agents , a suite of composable APIs for building and deploying autonomous agents. Managed Agents provides the agent harness, sandboxes, credential ha",
+      "date_guess": "2026-11-12",
+      "source": "https://claude.com/resources/articles/self-hosted-claude-managed-agents",
+      "hash": "e2aa97731310d288",
+      "fetched_at": "2026-11-29T15:46:12.446961+00:00"
+    },
+    {
+      "vendor": "Anthropic",
+      "title": "Introducing Claude Whiteboards, Claude Sheets, and Claude Data",
+      "summary": "Contents Claude Whiteboards Claude Sheets Claude Data Work in your other tools, too Getting started Today we’re launching Claude Whiteboards and Claude Sheets in beta, and Claude Dashboards (opens in new tab) becomes generally available as Claude Data. Whiteboards is a shared board where your team brainstorms with Claude, Sheets is a spreadsheet Claude builds and edits with you, and Claude Data adds data stories, certified queries, and live sharing. These are available on all paid plans. Working",
+      "date_guess": "2026-11-10",
+      "source": "https://claude.com/resources/articles/sheets-whiteboards-data",
+      "hash": "8b9d931c680ca881",
+      "fetched_at": "2026-11-29T15:46:12.447205+00:00"
+    },
+    {
+      "vendor": "Anthropic",
+      "title": "More ways to work with Claude: Sheets, Whiteboards, and Interactive Connectors",
+      "summary": "Contents All your connectors and context Bring ideas to life faster, together Teams already working this way Built for and with enterprises Work that keeps up with your ideas We've seen Claude Code change how developers work. Engineers went from manually coding line by line, to describing ideas and reviewing what Claude built. It reconnected them with the joy of building. Our goal is to bring that magic to every team, and today we're expanding what Claude makes possible. We're introducing new ar",
+      "date_guess": "2026-11-10",
+      "source": "https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors",
+      "hash": "aa45e60c9bb01198",
+      "fetched_at": "2026-11-29T15:46:12.447719+00:00"
+    },
+    {
+      "vendor": "Anthropic",
+      "title": "How Curative is building a national provider network with agents on Claude",
+      "summary": "Contents Gwen: the provider contracts agent What Curative learned from building agents that negotiate with people Where Curative is going next In our series, How startups build with Claude , we highlight how startups are transforming their industries with AI. In this article, we share how Curative built a hierarchy of agents on Claude to sign provider contracts about 50 times faster than its team did in 2025. The quick pitch Name Curative Founded 2020; launched its health plan in 2022 Founders F",
+      "date_guess": "2026-11-10",
+      "source": "https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude",
+      "hash": "9810e27437d3847f",
+      "fetched_at": "2026-11-29T15:46:12.448230+00:00"
+    },
+    {
+      "vendor": "Anthropic",
+      "title": "Your apps can now open in Claude, and Claude can work in them",
+      "summary": "Contents Work with Claude in the tools you use For developers: built on MCP Apps Getting started Earlier this year, we launched interactive connectors (opens in new tab) to bring a small live view of tools into Claude. Starting today, where a connector supports it, you can open a tool beside your conversation or expand it to full screen, and ask Claude to work alongside you and make changes directly. This is rolling out on the web and in the Claude desktop app on all plans, as part of the new Cl",
+      "date_guess": "2026-11-10",
+      "source": "https://claude.com/resources/articles/interactive-connectors-full-tool",
+      "hash": "fc076b6085fb58a3",
+      "fetched_at": "2026-11-29T15:46:12.448423+00:00"
+    },
+    {
+      "vendor": "Anthropic",
+      "title": "JPMorganChase expands Claude Code to more employees across the firm",
+      "summary": "Contents Reaching product teams and advisors Built for a regulated firm JPMorganChase is rolling out Claude across the firm, to more employees beyond engineers. In the Commercial and Investment Bank, work moves into production faster, and the firm redeploys that capacity against its business priorities. Teams are modernizing other legacy systems , and engineers are building their own agents, including pull request review and self-healing agents, and sharing what works. Infrastructure and operati",
+      "date_guess": "2026-11-09",
+      "source": "https://claude.com/resources/articles/jpmorganchase-expands-claude-code",
+      "hash": "e0e3eccafdc184b6",
+      "fetched_at": "2026-11-29T15:46:12.448573+00:00"
+    },
+    {
+      "vendor": "Anthropic",
+      "title": "Introducing Personal Finance in Claude",
+      "summary": "Contents What it looks like Security and privacy Getting started What’s next Getting answers about your money no longer means opening every banking app and doing the math yourself. With Personal Finance in Claude, you can securely connect your bank and card accounts and ask in your own words. Access is read-only, and Personal Finance can’t move, manage, or invest your money. Claude gives you answers in everyday language, from your balances and transactions, and explains any term that's new to yo",
+      "date_guess": "2026-11-05",
+      "source": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+      "hash": "1039259296672569",
+      "fetched_at": "2026-11-29T15:46:12.448782+00:00"
+    },
+    {
+      "vendor": "Anthropic",
       "title": "How Cresta turned CX expertise into an agent builder on the Claude Agent SDK",
       "summary": "In our series, How startups build with Claude , we look at the decisions behind AI products. Here, we explore how Cresta brought its expertise building AI-native customer experience into Conductor , an agent that helps developers build and improve other agents. The quick pitch Name Cresta Founded 2017 CEO Ping Wu Growth $270M+ raised. $100M+ ARR. Helping organizations like United Airlines, CVS Health, and Marriott deliver exceptional customer experiences Building enterprise AI agents for custome",
       "date_guess": "2026-10-05",
@@ -3223,6 +3403,6 @@
       "fetched_at": "2026-08-21T15:54:17.871452+00:00"
     }
   ],
-  "last_checked": "2026-11-28T15:45:07.889374+00:00",
+  "last_checked": "2026-11-29T15:46:12.451779+00:00",
   "fetch_warnings": []
 }
