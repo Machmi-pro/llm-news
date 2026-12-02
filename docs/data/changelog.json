@@ -2,6 +2,15 @@
   "entries": [
     {
       "vendor": "OpenAI",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "date_guess": "2026-12-01",
+      "source": "https://openai.com/index/openai-aws-reinvent-2026",
+      "hash": "7bb21c954c590ef2",
+      "fetched_at": "2026-12-02T03:20:06.838754+00:00"
+    },
+    {
+      "vendor": "OpenAI",
       "title": "Netomi unlocks the agentic web for the enterprise",
       "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
       "date_guess": "2026-11-30",
@@ -17,6 +26,15 @@
       "source": "https://openai.com/business/customer-stories/smart-biz-it-dots",
       "hash": "5c78f078c299b4f6",
       "fetched_at": "2026-11-30T19:37:47.881713+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "title": "People must remain in control of the future",
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "date_guess": "2026-11-30",
+      "source": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "hash": "390c300cd266002f",
+      "fetched_at": "2026-12-02T03:20:06.838813+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -2683,22 +2701,22 @@
       "fetched_at": "2026-08-21T15:54:17.743054+00:00"
     },
     {
-      "vendor": "OpenAI",
-      "title": "Advancing responsible AI across Europe",
-      "summary": "OpenAI shares how its safety, security, transparency, and provenance practices support responsible AI governance in Europe. The work will continue as the EU AI Act advances.",
-      "date_guess": "2026-07-31",
-      "source": "https://openai.com/index/advancing-responsible-ai-across-europe",
-      "hash": "9b8a6e8ef850948c",
-      "fetched_at": "2026-08-21T15:54:17.743065+00:00"
+      "vendor": "Anthropic",
+      "title": "Claude projects are now in beta on Team and Enterprise plans",
+      "summary": "Contents What changes for Team and Enterprise members What you can do with a project What admins control Getting started We're bringing the redesigned projects experience (opens in new tab) to Team and Enterprise plans. Each project gives you one conversation for work that would otherwise take several chats, from research and documents to code. Send Claude every ask and fix as it comes to you, and it sorts each one into its own thread (opens in new tab) and runs them in parallel. New work builds",
+      "date_guess": "2026-11-30",
+      "source": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+      "hash": "4a31672e8fb0f52e",
+      "fetched_at": "2026-12-02T03:20:07.517525+00:00"
     },
     {
-      "vendor": "OpenAI",
-      "title": "Building abundant intelligence",
-      "summary": "A full-stack approach to making advanced AI more capable, more affordable, and more widely useful.",
-      "date_guess": "2026-07-31",
-      "source": "https://openai.com/index/building-abundant-intelligence",
-      "hash": "cd181a26a1c7600d",
-      "fetched_at": "2026-08-21T15:54:17.743074+00:00"
+      "vendor": "Anthropic",
+      "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
+      "summary": "Contents Finding hidden vulnerabilities beneath the surface What cyber defenders have found with Mythos models Increasing validation and remediation capacity Cyber Verification Program now available in AWS GovCloud (US) Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense through Amazon Bedrock in AWS GovCloud (US). This is the first time Claude Mythos, Anthropic’s most advanced cybersecurity model, is available in AWS GovCloud (US)",
+      "date_guess": "2026-11-30",
+      "source": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+      "hash": "c124cf346ab436a3",
+      "fetched_at": "2026-12-02T03:20:07.517714+00:00"
     },
     {
       "vendor": "Anthropic",
@@ -3403,6 +3421,6 @@
       "fetched_at": "2026-08-21T15:54:17.871452+00:00"
     }
   ],
-  "last_checked": "2026-11-30T19:37:48.179878+00:00",
+  "last_checked": "2026-12-02T03:20:07.528530+00:00",
   "fetch_warnings": []
 }
