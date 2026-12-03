@@ -2,6 +2,69 @@
   "entries": [
     {
       "vendor": "OpenAI",
+      "title": "The demand for frontier intelligence",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "date_guess": "2026-12-02",
+      "source": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "hash": "f89041a2753f856a",
+      "fetched_at": "2026-12-03T08:01:41.704438+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+      "date_guess": "2026-12-02",
+      "source": "https://openai.com/business/customer-stories/leave-a-nest",
+      "hash": "203cd0c75dde39e7",
+      "fetched_at": "2026-12-03T08:01:41.704482+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "date_guess": "2026-12-02",
+      "source": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "hash": "47686cb10031ce90",
+      "fetched_at": "2026-12-03T08:01:41.704503+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "date_guess": "2026-12-02",
+      "source": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "hash": "81d9657a39ef9f50",
+      "fetched_at": "2026-12-03T08:01:41.704521+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+      "date_guess": "2026-12-02",
+      "source": "https://openai.com/business/customer-stories/godaddy",
+      "hash": "a9ff430105581352",
+      "fetched_at": "2026-12-03T08:01:41.704543+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "title": "Momentic builds software tests that adapt as products change",
+      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "date_guess": "2026-12-02",
+      "source": "https://openai.com/business/customer-stories/momentic",
+      "hash": "708d1cbe57248746",
+      "fetched_at": "2026-12-03T08:01:41.704560+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "title": "Bringing dots to more people in ChatGPT",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "date_guess": "2026-12-02",
+      "source": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "hash": "64a479a075b301bc",
+      "fetched_at": "2026-12-03T08:01:41.704576+00:00"
+    },
+    {
+      "vendor": "OpenAI",
       "title": "OpenAI and AWS expand partnership at re:Invent",
       "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
       "date_guess": "2026-12-01",
@@ -2638,67 +2701,31 @@
       "fetched_at": "2026-08-21T15:54:17.742977+00:00"
     },
     {
-      "vendor": "OpenAI",
-      "title": "From asking to doing: How the world is putting ChatGPT to work",
-      "summary": "New OpenAI Signals data shows how people use ChatGPT worldwide, with country-level insights on adoption, usage trends, and evolving behavior.",
-      "date_guess": "2026-08-06",
-      "source": "https://openai.com/index/how-the-world-is-putting-chatgpt-to-work",
-      "hash": "4684dbc7b1f80c6c",
-      "fetched_at": "2026-08-21T15:54:17.742988+00:00"
+      "vendor": "Anthropic",
+      "title": "Run Claude on premises via AWS AI Factories",
+      "summary": "Contents Built for regulated and sovereign workloads Get started Claude via AWS AI Factories is now available, allowing enterprises to run Claude in their own data center, on a dedicated deployment that AWS builds and operates.* With AWS AI Factories, customers provide the data center space, power, and cooling, and AWS holds the deployment to the same security and operational standards as any AWS Region. Claude is served through Amazon Bedrock inside the AWS AI Factory, with inference running en",
+      "date_guess": "2026-12-02",
+      "source": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+      "hash": "07f6310f7f861fc6",
+      "fetched_at": "2026-12-03T08:01:41.995991+00:00"
     },
     {
-      "vendor": "OpenAI",
-      "title": "Third-party cyber evaluations involving OpenAI models",
-      "summary": "OpenAI explains recent third-party cybersecurity evaluation incidents and outlines new safeguards to strengthen AI model testing and evaluation.",
-      "date_guess": "2026-08-04",
-      "source": "https://openai.com/index/third-party-cyber-evaluations-involving-openai-models",
-      "hash": "1184f2862c29e25b",
-      "fetched_at": "2026-08-21T15:54:17.742998+00:00"
+      "vendor": "Anthropic",
+      "title": "New ways to build with Claude on AWS",
+      "summary": "Contents New: Claude Managed Agents for Amazon Bedrock New: Claude via AWS AI Factories Enterprise Frontier Safeguards for AWS customers Other ways to build with Claude and AWS This week at re:Invent, we’re announcing two new ways to build with Claude on AWS: Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories. Claude Managed Agents for Amazon Bedrock (opens in new tab) lets teams build and run agents that can work for hours at a time, with AWS operating the service and proc",
+      "date_guess": "2026-12-02",
+      "source": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
+      "hash": "bb4d0711b54dc20b",
+      "fetched_at": "2026-12-03T08:01:41.996220+00:00"
     },
     {
-      "vendor": "OpenAI",
-      "title": "New ways to learn and teach with ChatGPT Work and Codex",
-      "summary": "Explore new education plugins for ChatGPT Work and Codex that help K–12 teachers, college educators, and students learn, teach, research, and build.",
-      "date_guess": "2026-08-04",
-      "source": "https://openai.com/index/learn-teach-chatgpt-work-codex",
-      "hash": "54aa49a9783904bb",
-      "fetched_at": "2026-08-21T15:54:17.743011+00:00"
-    },
-    {
-      "vendor": "OpenAI",
-      "title": "Apple is getting this wrong",
-      "summary": "OpenAI addresses Apple’s baseless lawsuit, corrects claims about its employees, and shares messages documenting what happened.",
-      "date_guess": "2026-08-03",
-      "source": "https://openai.com/index/apple-is-getting-this-wrong",
-      "hash": "46cc82ee8ce60627",
-      "fetched_at": "2026-08-21T15:54:17.743022+00:00"
-    },
-    {
-      "vendor": "OpenAI",
-      "title": "How we built a realtime system for responsive voice AI in six months",
-      "summary": "GPT-Live enables continuous voice interaction with AI, using a turnless speech model and low-latency architecture for faster, more natural conversations.",
-      "date_guess": "2026-08-03",
-      "source": "https://openai.com/index/continuous-voice-interaction-with-gpt-live",
-      "hash": "9a434c78b4a2af59",
-      "fetched_at": "2026-08-21T15:54:17.743032+00:00"
-    },
-    {
-      "vendor": "OpenAI",
-      "title": "Circles powers telco personalization with OpenAI technology",
-      "summary": "Circles uses the OpenAI API and Codex to power AI-native telco experiences, increasing ARPU by 22%, reducing churn by 9%, and improving development efficiency.",
-      "date_guess": "2026-08-03",
-      "source": "https://openai.com/index/circles",
-      "hash": "949f6beef3448fb0",
-      "fetched_at": "2026-08-21T15:54:17.743043+00:00"
-    },
-    {
-      "vendor": "OpenAI",
-      "title": "Ten advances in mathematics and theoretical computer science",
-      "summary": "OpenAI shares new results on long-standing open problems in mathematics and theoretical computer science, including advances in geometry, cryptography, and complexity.",
-      "date_guess": "2026-08-01",
-      "source": "https://openai.com/index/ten-advances-in-mathematics",
-      "hash": "fb011fe30c0bf4b5",
-      "fetched_at": "2026-08-21T15:54:17.743054+00:00"
+      "vendor": "Anthropic",
+      "title": "Claude Managed Agents for Amazon Bedrock is now available in public preview",
+      "summary": "Contents Building agents with Claude on Amazon Bedrock Ways to use Claude Managed Agents for Amazon Bedrock Choosing the right deployment option for your business Getting started Claude Managed Agents for Amazon Bedrock is now available in public preview. Bedrock customers can build autonomous agents with the infrastructure and data processing managed by AWS. This release gives AWS customers another way to build with Claude Managed Agents, alongside Claude Platform on AWS (opens in new tab) . Bu",
+      "date_guess": "2026-12-02",
+      "source": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
+      "hash": "2f301ca3b4c6be74",
+      "fetched_at": "2026-12-03T08:01:41.996611+00:00"
     },
     {
       "vendor": "Anthropic",
@@ -3421,6 +3448,6 @@
       "fetched_at": "2026-08-21T15:54:17.871452+00:00"
     }
   ],
-  "last_checked": "2026-12-02T03:20:07.528530+00:00",
+  "last_checked": "2026-12-03T08:01:42.008141+00:00",
   "fetch_warnings": []
 }
