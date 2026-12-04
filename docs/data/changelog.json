@@ -2,6 +2,33 @@
   "entries": [
     {
       "vendor": "OpenAI",
+      "title": "How we measure alignment",
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "date_guess": "2026-12-03",
+      "source": "https://openai.com/index/how-we-measure-alignment",
+      "hash": "67627958e120177f",
+      "fetched_at": "2026-12-04T15:13:20.312853+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "date_guess": "2026-12-03",
+      "source": "https://openai.com/business/customer-stories/intuit",
+      "hash": "d7a2344a694e37ac",
+      "fetched_at": "2026-12-04T15:13:20.312886+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "date_guess": "2026-12-03",
+      "source": "https://openai.com/business/customer-stories/pillsbury",
+      "hash": "363d5ce98918c6f8",
+      "fetched_at": "2026-12-04T15:13:20.312900+00:00"
+    },
+    {
+      "vendor": "OpenAI",
       "title": "The demand for frontier intelligence",
       "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
       "date_guess": "2026-12-02",
@@ -2674,31 +2701,13 @@
       "fetched_at": "2026-08-21T15:54:17.742942+00:00"
     },
     {
-      "vendor": "OpenAI",
-      "title": "How HSP GRUPPE builds AI capabilities for tax advisory",
-      "summary": "Discover how HSP GRUPPE uses ChatGPT Enterprise to boost productivity, improve work quality, and create more capacity for tax advisory and client service.",
-      "date_guess": "2026-08-07",
-      "source": "https://openai.com/index/hsp-gruppe",
-      "hash": "25a92bf44d6ea40b",
-      "fetched_at": "2026-08-21T15:54:17.742953+00:00"
-    },
-    {
-      "vendor": "OpenAI",
-      "title": "Improving GPT‑5.6 Sol in ChatGPT—and expanding access to GPT-5.6 Luna for free users",
-      "summary": "ChatGPT introduces improved GPT-5.6 Sol with better accuracy and consistency, plus expanded access for free users and unlimited everyday chats with GPT-5.6 Luna.",
-      "date_guess": "2026-08-06",
-      "source": "https://openai.com/index/improving-gpt-5-6-sol-in-chatgpt",
-      "hash": "96d4dfd5430fe4ad",
-      "fetched_at": "2026-08-21T15:54:17.742965+00:00"
-    },
-    {
-      "vendor": "OpenAI",
-      "title": "Working with the American Psychological Association on youth mental health and AI",
-      "summary": "OpenAI and the American Psychological Association advance evidence-based guidance, resources, and safeguards for responsible AI use and youth mental health.",
-      "date_guess": "2026-08-06",
-      "source": "https://openai.com/index/openai-and-apa-partner-to-advance-responsible-ai",
-      "hash": "b640a1d2598af810",
-      "fetched_at": "2026-08-21T15:54:17.742977+00:00"
+      "vendor": "Anthropic",
+      "title": "Understanding the business value of Claude Code",
+      "summary": "As software engineering organizations increasingly adopt coding agents like Claude Code to accelerate and modernize the software development life cycle, leaders need to understand where these tools add value and how to measure it. To better understand the impact of Claude Code for our enterprise customers, we sponsored an IDC Business Value Solution Brief for Claude Code, a new study that examines how four U.S. organizations use Claude Code across the software development life cycle and estimate",
+      "date_guess": "2026-12-03",
+      "source": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
+      "hash": "4225f2c41ce0b935",
+      "fetched_at": "2026-12-04T15:13:20.500647+00:00"
     },
     {
       "vendor": "Anthropic",
@@ -3448,6 +3457,6 @@
       "fetched_at": "2026-08-21T15:54:17.871452+00:00"
     }
   ],
-  "last_checked": "2026-12-03T08:01:42.008141+00:00",
+  "last_checked": "2026-12-04T15:13:20.508583+00:00",
   "fetch_warnings": []
 }
