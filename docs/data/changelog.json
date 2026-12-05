@@ -2,6 +2,24 @@
   "entries": [
     {
       "vendor": "OpenAI",
+      "title": "Expanding AI access for California’s public servants",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "date_guess": "2026-12-04",
+      "source": "https://openai.com/index/expanding-ai-access-california-government",
+      "hash": "bb677bf684ffba87",
+      "fetched_at": "2026-12-05T15:51:51.901363+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "date_guess": "2026-12-04",
+      "source": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "hash": "9f9d90a581891956",
+      "fetched_at": "2026-12-05T15:51:51.901393+00:00"
+    },
+    {
+      "vendor": "OpenAI",
       "title": "How we measure alignment",
       "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
       "date_guess": "2026-12-03",
@@ -2683,24 +2701,6 @@
       "fetched_at": "2026-08-21T15:54:17.742919+00:00"
     },
     {
-      "vendor": "OpenAI",
-      "title": "How Zapier transformed core marketing processes with ChatGPT Work",
-      "summary": "The enterprise marketing team at Zapier uses ChatGPT Work to reduce the number of drop-offs in its lead funnel, build campaign assets, and automate reporting.",
-      "date_guess": "2026-08-10",
-      "source": "https://openai.com/index/zapier",
-      "hash": "4c82865413ecc4a9",
-      "fetched_at": "2026-08-21T15:54:17.742930+00:00"
-    },
-    {
-      "vendor": "OpenAI",
-      "title": "Responding to the next frontier of critical cyber capabilities",
-      "summary": "OpenAI is sharing preliminary cybersecurity evaluations for Astra and the steps we’re taking to strengthen safeguards and security controls.",
-      "date_guess": "2026-08-07",
-      "source": "https://openai.com/index/responding-next-frontier-critical-cyber-capabilities",
-      "hash": "ed6b42203a75339c",
-      "fetched_at": "2026-08-21T15:54:17.742942+00:00"
-    },
-    {
       "vendor": "Anthropic",
       "title": "Understanding the business value of Claude Code",
       "summary": "As software engineering organizations increasingly adopt coding agents like Claude Code to accelerate and modernize the software development life cycle, leaders need to understand where these tools add value and how to measure it. To better understand the impact of Claude Code for our enterprise customers, we sponsored an IDC Business Value Solution Brief for Claude Code, a new study that examines how four U.S. organizations use Claude Code across the software development life cycle and estimate",
@@ -3457,6 +3457,6 @@
       "fetched_at": "2026-08-21T15:54:17.871452+00:00"
     }
   ],
-  "last_checked": "2026-12-04T15:13:20.508583+00:00",
+  "last_checked": "2026-12-05T15:51:52.229970+00:00",
   "fetch_warnings": []
 }
