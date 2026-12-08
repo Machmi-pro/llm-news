@@ -2,6 +2,24 @@
   "entries": [
     {
       "vendor": "OpenAI",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "date_guess": "2026-12-08",
+      "source": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "hash": "3f3fd37057893fe2",
+      "fetched_at": "2026-12-08T18:55:48.162933+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "date_guess": "2026-12-08",
+      "source": "https://openai.com/index/millennium-expands-openai-access",
+      "hash": "e2a85634805d7210",
+      "fetched_at": "2026-12-08T18:55:48.162974+00:00"
+    },
+    {
+      "vendor": "OpenAI",
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
       "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
       "date_guess": "2026-12-05",
@@ -2683,24 +2701,6 @@
       "fetched_at": "2026-08-21T15:54:17.742885+00:00"
     },
     {
-      "vendor": "OpenAI",
-      "title": "Expanding Daybreak as the Cyber Defense Window Narrows",
-      "summary": "Meet GPT-5.6-Cyber, OpenAI’s cybersecurity-specific model available through Daybreak Red for authorized vulnerability research, exploit validation, and security testing.",
-      "date_guess": "2026-08-10",
-      "source": "https://openai.com/index/expanding-daybreak-as-the-cyber-defense-window-narrows",
-      "hash": "7ada3a4ac41e4150",
-      "fetched_at": "2026-08-21T15:54:17.742897+00:00"
-    },
-    {
-      "vendor": "OpenAI",
-      "title": "Premium seats are coming to ChatGPT Business",
-      "summary": "Premium seats are coming to ChatGPT Business. Sign up by August 20 to get $100 in workspace credits and unlock higher usage for your team's most demanding work.",
-      "date_guess": "2026-08-10",
-      "source": "https://openai.com/index/premium-seats-chatgpt-business",
-      "hash": "93a74553aa446baf",
-      "fetched_at": "2026-08-21T15:54:17.742908+00:00"
-    },
-    {
       "vendor": "Anthropic",
       "title": "Understanding the business value of Claude Code",
       "summary": "As software engineering organizations increasingly adopt coding agents like Claude Code to accelerate and modernize the software development life cycle, leaders need to understand where these tools add value and how to measure it. To better understand the impact of Claude Code for our enterprise customers, we sponsored an IDC Business Value Solution Brief for Claude Code, a new study that examines how four U.S. organizations use Claude Code across the software development life cycle and estimate",
@@ -3457,6 +3457,6 @@
       "fetched_at": "2026-08-21T15:54:17.871452+00:00"
     }
   ],
-  "last_checked": "2026-12-07T20:03:08.306331+00:00",
+  "last_checked": "2026-12-08T18:55:48.420336+00:00",
   "fetch_warnings": []
 }
