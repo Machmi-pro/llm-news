@@ -2,6 +2,33 @@
   "entries": [
     {
       "vendor": "OpenAI",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "date_guess": "2026-12-09",
+      "source": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "hash": "352d1d69029b8b67",
+      "fetched_at": "2026-12-09T21:31:15.508991+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "date_guess": "2026-12-09",
+      "source": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "hash": "ecd58441d629f75e",
+      "fetched_at": "2026-12-09T21:31:15.509020+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "title": "How much water and electricity does AI use?",
+      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "date_guess": "2026-12-09",
+      "source": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "hash": "ecf03db28516ef4c",
+      "fetched_at": "2026-12-09T21:31:15.509038+00:00"
+    },
+    {
+      "vendor": "OpenAI",
       "title": "Perplexity builds and secures AI search with Codex and Daybreak",
       "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
       "date_guess": "2026-12-08",
@@ -17,6 +44,15 @@
       "source": "https://openai.com/index/millennium-expands-openai-access",
       "hash": "e2a85634805d7210",
       "fetched_at": "2026-12-08T18:55:48.162974+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "date_guess": "2026-12-08",
+      "source": "https://openai.com/index/vulnerability-response-with-ai",
+      "hash": "b479eb74433dbf2f",
+      "fetched_at": "2026-12-09T21:31:15.509050+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -2665,40 +2701,40 @@
       "fetched_at": "2026-08-21T15:54:17.742837+00:00"
     },
     {
-      "vendor": "OpenAI",
-      "title": "OpenAI’s letter to Governor Abbott on responsible AI infrastructure in Texas",
-      "summary": "OpenAI sent Governor Greg Abbott a letter outlining its commitment to responsible AI infrastructure in Texas. The letter supports reliable, transparent growth that benefits Texans.",
-      "date_guess": "2026-08-10",
-      "source": "https://openai.com/index/responsible-ai-infrastructure-texas",
-      "hash": "d22ebcbad608ecc5",
-      "fetched_at": "2026-08-21T15:54:17.742850+00:00"
+      "vendor": "Anthropic",
+      "title": "Claude Tag is now generally available in Slack",
+      "summary": "Contents What teams get done in a thread Roll it out with control and visibility Getting started Claude Tag is now generally available in Slack, so you can tag @Claude in a thread and hand it work where your team already chats. When you invite Claude to a channel, it can understand conversations and threads, so it can jump in or take on work without needing anyone to explain the larger context. Claude participates like another member of the team and adapts as new messages come in, so your team c",
+      "date_guess": "2026-12-09",
+      "source": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+      "hash": "717b5658f52a910a",
+      "fetched_at": "2026-12-09T21:31:15.828705+00:00"
     },
     {
-      "vendor": "OpenAI",
-      "title": "Model ML completes finance work more efficiently with GPT-5.6 Sol",
-      "summary": "Model ML uses GPT-5.6 Sol to carry finance work from research and analysis through editable, traceable PowerPoint decks and Excel workbooks.",
-      "date_guess": "2026-08-10",
-      "source": "https://openai.com/index/model-ml",
-      "hash": "1305b512c2198d80",
-      "fetched_at": "2026-08-21T15:54:17.742860+00:00"
+      "vendor": "Anthropic",
+      "title": "Bringing QuickBooks Financial Platform into Claude",
+      "summary": "Contents What you can do with QuickBooks in Claude You stay in control of your books and your data How businesses use QuickBooks in Claude Getting started Today we're launching the QuickBooks in Claude (opens in new tab) and the Intuit Accountant Suite (opens in new tab) plugins, built in partnership with Intuit for small business owners and the accountants who serve them. With the QuickBooks plugin, business owners can ask Claude to categorize transactions, reconcile accounts, manage bills, and",
+      "date_guess": "2026-12-08",
+      "source": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+      "hash": "86bcc30a23e1476f",
+      "fetched_at": "2026-12-09T21:31:15.829008+00:00"
     },
     {
-      "vendor": "OpenAI",
-      "title": "What building an AI-native finance function taught me",
-      "summary": "OpenAI CFO Sarah Friar shares five lessons for building an AI-native finance function, from automated forecasting to stronger controls and AI ROI.",
-      "date_guess": "2026-08-10",
-      "source": "https://openai.com/index/building-an-ai-native-finance-function",
-      "hash": "d03a548b2b83b7d4",
-      "fetched_at": "2026-08-21T15:54:17.742871+00:00"
+      "vendor": "Anthropic",
+      "title": "Workload Authorization Grant: an open standard for secure agent access",
+      "summary": "Contents Agents need their own credentials for scalable and secure access to systems Agent platforms, MCP servers, and identity providers add support Built as an open standard Getting started Today we're introducing support for Workload Authorization Grant (WAG), an open standard built on OAuth that lets agents access tools and systems with a traceable identity and scoped access. This gives enterprises more control and visibility over their agents, making it easier to scale them securely. WAG is",
+      "date_guess": "2026-12-08",
+      "source": "https://claude.com/resources/articles/workload-authorization-grant",
+      "hash": "a702779d555d5905",
+      "fetched_at": "2026-12-09T21:31:15.829125+00:00"
     },
     {
-      "vendor": "OpenAI",
-      "title": "Putting frontier cyber models in more trusted hands",
-      "summary": "Approved Daybreak partners can use OpenAI’s frontier cyber models to deliver authorized, governed cybersecurity services to customers.",
-      "date_guess": "2026-08-10",
-      "source": "https://openai.com/index/putting-frontier-cyber-models-in-more-trusted-hands",
-      "hash": "458746c7ab94421d",
-      "fetched_at": "2026-08-21T15:54:17.742885+00:00"
+      "vendor": "Anthropic",
+      "title": "How Anthropic's engineers turn ideas into AI agents",
+      "summary": "Contents Phase 1: Prioritize Phase 2: Discover and design Phase 3: Build, evaluate, and prove it in production Phase 4: Go live Phase 5: Sustain A repeatable process is as valuable an output as the agent Additional resources Acknowledgements In our Notes from the Field series, Anthropic forward deployed engineers and technical deployment leads share best practices from real customer deployments. In this article, we share the process we run with customers to take a single agent from an idea to pr",
+      "date_guess": "2026-12-07",
+      "source": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+      "hash": "c00d296b4f670104",
+      "fetched_at": "2026-12-09T21:31:15.829937+00:00"
     },
     {
       "vendor": "Anthropic",
@@ -3457,6 +3493,6 @@
       "fetched_at": "2026-08-21T15:54:17.871452+00:00"
     }
   ],
-  "last_checked": "2026-12-08T18:55:48.420336+00:00",
+  "last_checked": "2026-12-09T21:31:15.838366+00:00",
   "fetch_warnings": []
 }
