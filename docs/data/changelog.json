@@ -2,6 +2,24 @@
   "entries": [
     {
       "vendor": "OpenAI",
+      "title": "Introducing GPT‑6.3 Astra",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "date_guess": "2026-12-11",
+      "source": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "hash": "8188b381900b2bd0",
+      "fetched_at": "2026-12-11T23:49:55.394700+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "date_guess": "2026-12-11",
+      "source": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "hash": "a4e501436da51483",
+      "fetched_at": "2026-12-11T23:49:55.394730+00:00"
+    },
+    {
+      "vendor": "OpenAI",
       "title": "Investing in San Francisco",
       "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
       "date_guess": "2026-12-10",
@@ -2683,22 +2701,13 @@
       "fetched_at": "2026-08-21T15:54:17.742784+00:00"
     },
     {
-      "vendor": "OpenAI",
-      "title": "OpenAI appoints Dali Rajic as Chief Revenue Officer",
-      "summary": "OpenAI appoints Dali Rajic as Chief Revenue Officer to lead its global revenue organization and help businesses realize the full value of AI.",
-      "date_guess": "2026-08-13",
-      "source": "https://openai.com/index/dali-rajic-chief-revenue-officer",
-      "hash": "3f6c94f49daec8e8",
-      "fetched_at": "2026-08-21T15:54:17.742794+00:00"
-    },
-    {
-      "vendor": "OpenAI",
-      "title": "How Fyxer built an AI executive assistant people trust",
-      "summary": "Fyxer uses OpenAI models, fine-tuning, memory, and real user feedback to organize inboxes and draft emails in each user’s voice.",
-      "date_guess": "2026-08-13",
-      "source": "https://openai.com/index/fyxer",
-      "hash": "96f1c5b9d2f91612",
-      "fetched_at": "2026-09-14T13:11:09.078147+00:00"
+      "vendor": "Anthropic",
+      "title": "Work has a new rhythm with Claude Duet",
+      "summary": "Contents What we learned and improved from the research preview Stronger safeguards and controls How people use Claude Duet Getting started Claude Duet (opens in new tab) is a proactive agent for work, available as a standalone app. Throughout the day, it checks connected tools like your email and calendar and picks up tasks without waiting to be asked. It might propose a time for your next client call, build a slide deck you've been putting off, or prototype a website update from a meeting tran",
+      "date_guess": "2026-12-10",
+      "source": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "hash": "59c687670db4e37f",
+      "fetched_at": "2026-12-11T23:49:55.592261+00:00"
     },
     {
       "vendor": "Anthropic",
@@ -3520,6 +3529,6 @@
       "fetched_at": "2026-08-21T15:54:17.871452+00:00"
     }
   ],
-  "last_checked": "2026-12-10T23:19:41.241328+00:00",
+  "last_checked": "2026-12-11T23:49:55.600779+00:00",
   "fetch_warnings": []
 }
