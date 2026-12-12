@@ -2702,6 +2702,15 @@
     },
     {
       "vendor": "Anthropic",
+      "title": "Giving defenders the advantage in the AI transition",
+      "summary": "Contents How we got here Where this leads What to do now AI is proving to be an accelerant for attackers and defenders alike. Researchers recently used AI to uncover PHP2Shell , a vulnerability in the software behind most of the world's websites. Security teams around the globe raced to patch it. And while patching has rightly risen to the top of most security teams' priority lists, it's just one of many actions teams must take to prepare for new threats. The cryptography that protects an organi",
+      "date_guess": "2026-12-11",
+      "source": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
+      "hash": "4afd3892da0a1141",
+      "fetched_at": "2026-12-12T22:35:27.521059+00:00"
+    },
+    {
+      "vendor": "Anthropic",
       "title": "Work has a new rhythm with Claude Duet",
       "summary": "Contents What we learned and improved from the research preview Stronger safeguards and controls How people use Claude Duet Getting started Claude Duet (opens in new tab) is a proactive agent for work, available as a standalone app. Throughout the day, it checks connected tools like your email and calendar and picks up tasks without waiting to be asked. It might propose a time for your next client call, build a slide deck you've been putting off, or prototype a website update from a meeting tran",
       "date_guess": "2026-12-10",
@@ -3529,6 +3538,6 @@
       "fetched_at": "2026-08-21T15:54:17.871452+00:00"
     }
   ],
-  "last_checked": "2026-12-11T23:49:55.600779+00:00",
+  "last_checked": "2026-12-12T22:35:27.529126+00:00",
   "fetch_warnings": []
 }
