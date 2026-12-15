@@ -2,6 +2,69 @@
   "entries": [
     {
       "vendor": "OpenAI",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "date_guess": "2026-12-14",
+      "source": "https://openai.com/index/norad-tracks-santa-2026",
+      "hash": "34943757af93ef77",
+      "fetched_at": "2026-12-15T02:27:13.138965+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "title": "Meet Skydive",
+      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "date_guess": "2026-12-14",
+      "source": "https://openai.com/index/meet-skydive",
+      "hash": "4684c011f9498246",
+      "fetched_at": "2026-12-15T02:27:13.138993+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "date_guess": "2026-12-14",
+      "source": "https://openai.com/index/preserving-human-understanding",
+      "hash": "9cef4350ad3d578d",
+      "fetched_at": "2026-12-15T02:27:13.139007+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "title": "Is insurance the answer?",
+      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "date_guess": "2026-12-14",
+      "source": "https://openai.com/index/is-insurance-the-answer",
+      "hash": "d2b002e1d31c6c10",
+      "fetched_at": "2026-12-15T02:27:13.139019+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "title": "How teams across MIXI build software with Codex",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "date_guess": "2026-12-14",
+      "source": "https://openai.com/business/customer-stories/mixi-codex",
+      "hash": "136f7fabb9f83cd8",
+      "fetched_at": "2026-12-15T02:27:13.139032+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "date_guess": "2026-12-14",
+      "source": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "hash": "128adaf62f8cd264",
+      "fetched_at": "2026-12-15T02:27:13.139043+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "date_guess": "2026-12-14",
+      "source": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "hash": "65c7a47fc8eefae5",
+      "fetched_at": "2026-12-15T02:27:13.139054+00:00"
+    },
+    {
+      "vendor": "OpenAI",
       "title": "Introducing GPT‑6.3 Astra",
       "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
       "date_guess": "2026-12-11",
@@ -2638,69 +2701,6 @@
       "fetched_at": "2026-08-21T15:54:17.742713+00:00"
     },
     {
-      "vendor": "OpenAI",
-      "title": "Asana cleared 5 years of engineering work in 2 weeks with Codex",
-      "summary": "Asana used OpenAI Codex to replace an outdated testing system in two weeks, completing work expected to take five years for about $12K.",
-      "date_guess": "2026-08-18",
-      "source": "https://openai.com/index/asana",
-      "hash": "201e1564d8c3777b",
-      "fetched_at": "2026-08-21T15:54:17.742724+00:00"
-    },
-    {
-      "vendor": "OpenAI",
-      "title": "Asana completed a years-long code migration in 2 weeks with Codex",
-      "summary": "Asana used OpenAI Codex to replace an outdated testing system in two weeks, with about $12K in model and infrastructure costs.",
-      "date_guess": "2026-08-18",
-      "source": "https://openai.com/index/asana",
-      "hash": "754b6a1cb230b8e4",
-      "fetched_at": "2026-09-26T11:40:56.069978+00:00"
-    },
-    {
-      "vendor": "OpenAI",
-      "title": "The Defender’s Window",
-      "summary": "AI is reshaping cybersecurity for attackers and defenders alike. Learn how OpenAI is strengthening its defenses and what security teams can do now.",
-      "date_guess": "2026-08-17",
-      "source": "https://openai.com/index/the-defenders-window",
-      "hash": "e185921879610fd2",
-      "fetched_at": "2026-08-21T15:54:17.742739+00:00"
-    },
-    {
-      "vendor": "OpenAI",
-      "title": "OpenAI joins PORTS-Pike project",
-      "summary": "OpenAI joins PORTS-Pike project, expanding community investment and supporting thousands of Southern Ohio jobs",
-      "date_guess": "2026-08-17",
-      "source": "https://openai.com/index/openai-joins-ports-pike-project",
-      "hash": "a4a67c51f78bc820",
-      "fetched_at": "2026-08-21T15:54:17.742749+00:00"
-    },
-    {
-      "vendor": "OpenAI",
-      "title": "New policy ideas for the Intelligence Age",
-      "summary": "OpenAI funds 14 independent projects exploring new AI policy ideas to expand economic opportunity and strengthen societal resilience in the Intelligence Age.",
-      "date_guess": "2026-08-17",
-      "source": "https://openai.com/index/new-policy-ideas-for-the-intelligence-age",
-      "hash": "3d408d1383b7da7b",
-      "fetched_at": "2026-08-21T15:54:17.742760+00:00"
-    },
-    {
-      "vendor": "OpenAI",
-      "title": "The builder’s guide to GPT‑5.6",
-      "summary": "Learn how startups use GPT-5.6 to build faster, more cost-efficient AI agents with smarter model selection and new Responses API capabilities.",
-      "date_guess": "2026-08-13",
-      "source": "https://openai.com/index/builders-guide-to-gpt-5-6",
-      "hash": "01430f188df74446",
-      "fetched_at": "2026-08-21T15:54:17.742771+00:00"
-    },
-    {
-      "vendor": "OpenAI",
-      "title": "Previewing Ultrafast mode: GPT-5.6 Sol at up to 14X the speed",
-      "summary": "Preview Ultrafast, a new OpenAI API service tier that runs GPT-5.6 Sol up to 14× faster. Powered by Cerebras, it delivers up to 750 output tokens per second.",
-      "date_guess": "2026-08-13",
-      "source": "https://openai.com/index/previewing-ultrafast",
-      "hash": "37edf461937746cd",
-      "fetched_at": "2026-08-21T15:54:17.742784+00:00"
-    },
-    {
       "vendor": "Anthropic",
       "title": "Giving defenders the advantage in the AI transition",
       "summary": "Contents How we got here Where this leads What to do now AI is proving to be an accelerant for attackers and defenders alike. Researchers recently used AI to uncover PHP2Shell , a vulnerability in the software behind most of the world's websites. Security teams around the globe raced to patch it. And while patching has rightly risen to the top of most security teams' priority lists, it's just one of many actions teams must take to prepare for new threats. The cryptography that protects an organi",
@@ -3538,6 +3538,6 @@
       "fetched_at": "2026-08-21T15:54:17.871452+00:00"
     }
   ],
-  "last_checked": "2026-12-13T22:04:07.311151+00:00",
+  "last_checked": "2026-12-15T02:27:13.373531+00:00",
   "fetch_warnings": []
 }
