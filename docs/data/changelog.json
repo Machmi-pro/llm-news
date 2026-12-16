@@ -2,6 +2,42 @@
   "entries": [
     {
       "vendor": "OpenAI",
+      "title": "The judgement bubble",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "date_guess": "2026-12-15",
+      "source": "https://openai.com/index/the-judgement-bubble",
+      "hash": "c90bdc66cea4c22c",
+      "fetched_at": "2026-12-16T02:31:38.407669+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "title": "Dynamic Weird Machine Programming",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "date_guess": "2026-12-15",
+      "source": "https://openai.com/index/dynamic-weird-machine-programming",
+      "hash": "5a605392723a5a67",
+      "fetched_at": "2026-12-16T02:31:38.407706+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "date_guess": "2026-12-15",
+      "source": "https://openai.com/index/enterprise-ai-in-2027",
+      "hash": "0c3b2b2f15e80888",
+      "fetched_at": "2026-12-16T02:31:38.407726+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "date_guess": "2026-12-15",
+      "source": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "hash": "009bd1f52ae35c43",
+      "fetched_at": "2026-12-16T02:31:38.407745+00:00"
+    },
+    {
+      "vendor": "OpenAI",
       "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
       "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
       "date_guess": "2026-12-14",
@@ -2665,40 +2701,40 @@
       "fetched_at": "2026-08-21T15:54:17.742670+00:00"
     },
     {
-      "vendor": "OpenAI",
-      "title": "Partnering with CodeAI to prepare the first AI generation",
-      "summary": "OpenAI and CodeAI are partnering to help students build AI literacy, think critically about AI, and develop the skills to use and shape it responsibly.",
-      "date_guess": "2026-08-18",
-      "source": "https://openai.com/index/partnering-with-codeai",
-      "hash": "4f08a3f74c061e5a",
-      "fetched_at": "2026-08-21T15:54:17.742681+00:00"
+      "vendor": "Anthropic",
+      "title": "Introducing the reseller program for the Claude Partner Network",
+      "summary": "Contents What this means for partners and businesses What’s next Businesses have long relied on trusted local partners to help them adopt new technologies. As more businesses move AI into production, they need partners who bring deep technical expertise, with strong support behind them. Today, we’re announcing a reseller program for the Claude Partner Network (opens in new tab) . We’re launching in Japan and Korea with nine initial partners: Classmethod, KDDI iret, NEC Corporation, Nomura Resear",
+      "date_guess": "2026-12-14",
+      "source": "https://claude.com/resources/articles/introducing-reseller-program",
+      "hash": "679e5d3cd5014100",
+      "fetched_at": "2026-12-16T02:31:38.602146+00:00"
     },
     {
-      "vendor": "OpenAI",
-      "title": "Pacing model development in an era of cyber-critical capabilities",
-      "summary": "OpenAI is strengthening monitoring, alignment, and security for frontier AI models. See how new safeguards are guiding the pace of model development.",
-      "date_guess": "2026-08-18",
-      "source": "https://openai.com/index/pacing-model-development-cyber-capabilities",
-      "hash": "522a40da146c872c",
-      "fetched_at": "2026-08-21T15:54:17.742692+00:00"
+      "vendor": "Anthropic",
+      "title": "Make your own phone widgets with Claude",
+      "summary": "Contents Widgets made with Claude How widgets work Getting started You can now build personal widgets for the things you want to check quickly on your phone, like notes for your next meeting or tasks left before a launch. Tell Claude what you want to see and how it should look. Claude can pull in details from an app you connect, and if you want to change something, just ask. When you’re happy with your widget, add it to your Home Screen alongside the apps you already use. Widgets made with Claud",
+      "date_guess": "2026-12-14",
+      "source": "https://claude.com/resources/articles/make-widgets",
+      "hash": "879bed968d4010a3",
+      "fetched_at": "2026-12-16T02:31:38.602329+00:00"
     },
     {
-      "vendor": "OpenAI",
-      "title": "Introducing ChatGPT for Teens: Built for learning, backed by protections",
-      "summary": "ChatGPT for Teens helps teens learn, think critically, and use AI with confidence, with stronger built-in protections, healthy-use features, and additional controls for parents.",
-      "date_guess": "2026-08-18",
-      "source": "https://openai.com/index/chatgpt-for-teens",
-      "hash": "1a3cef59cb8b1236",
-      "fetched_at": "2026-08-21T15:54:17.742703+00:00"
+      "vendor": "Anthropic",
+      "title": "Introducing a model router for Claude Enterprise",
+      "summary": "Contents Managing cost Measuring impact Managing Auto access Getting started A model router for the unified Claude experience , which brings chat and Cowork together, is available today in beta for Claude Enterprise. Once an admin turns it on, Auto becomes the default in the model picker. Claude then reads the first message of each new chat to choose the model (Claude Haiku 5.5, Sonnet 5.5, or Opus 5.5) and effort level. People use Claude for everything from fixing grammar to building a strategi",
+      "date_guess": "2026-12-14",
+      "source": "https://claude.com/resources/articles/auto-model-router",
+      "hash": "4389d626c461eea5",
+      "fetched_at": "2026-12-16T02:31:38.602560+00:00"
     },
     {
-      "vendor": "OpenAI",
-      "title": "How NVIDIA scales expertise with ChatGPT Work",
-      "summary": "NVIDIA teams use ChatGPT Work to reduce manual tasks, connect fast-moving signals, and scale successful workflows globally.",
-      "date_guess": "2026-08-18",
-      "source": "https://openai.com/index/nvidia/chatgpt-work",
-      "hash": "4d8789ece0d93eb0",
-      "fetched_at": "2026-08-21T15:54:17.742713+00:00"
+      "vendor": "Anthropic",
+      "title": "Don't let infrastructure slow down your agent build",
+      "summary": "Contents Sample project The production-ready stack What each component does and what happens without it What to request in week one When you don't need all of this Acknowledgements In our Notes from the Field series , Anthropic forward deployed engineers and technical deployment leads share best practices from real customer deployments. An agent is production-ready when it reaches systems through one governed route, records a transcript of every run, and has quality eval results on realistic bus",
+      "date_guess": "2026-12-14",
+      "source": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+      "hash": "a9f8e9a9a47146a7",
+      "fetched_at": "2026-12-16T02:31:38.603372+00:00"
     },
     {
       "vendor": "Anthropic",
@@ -3538,6 +3574,6 @@
       "fetched_at": "2026-08-21T15:54:17.871452+00:00"
     }
   ],
-  "last_checked": "2026-12-15T02:27:13.373531+00:00",
+  "last_checked": "2026-12-16T02:31:38.611600+00:00",
   "fetch_warnings": []
 }
