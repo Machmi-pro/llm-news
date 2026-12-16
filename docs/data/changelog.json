@@ -2,6 +2,24 @@
   "entries": [
     {
       "vendor": "OpenAI",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "date_guess": "2026-12-16",
+      "source": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "hash": "1214ff9894d6f9fb",
+      "fetched_at": "2026-12-16T17:28:26.783814+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "date_guess": "2026-12-16",
+      "source": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "hash": "8aae0fb693989b7c",
+      "fetched_at": "2026-12-16T17:28:26.783841+00:00"
+    },
+    {
+      "vendor": "OpenAI",
       "title": "The judgement bubble",
       "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
       "date_guess": "2026-12-15",
@@ -2683,22 +2701,13 @@
       "fetched_at": "2026-08-21T15:54:17.742646+00:00"
     },
     {
-      "vendor": "OpenAI",
-      "title": "ChatGPT Ads expands across Europe",
-      "summary": "ChatGPT Ads is expanding to 31 European markets. Learn how advertisers can reach people as they explore, compare options, and make decisions.",
-      "date_guess": "2026-08-18",
-      "source": "https://openai.com/index/chatgpt-ads-expands-across-europe",
-      "hash": "1ab429dd87a7a9e3",
-      "fetched_at": "2026-08-21T15:54:17.742658+00:00"
-    },
-    {
-      "vendor": "OpenAI",
-      "title": "Strengthening democratic oversight in national security",
-      "summary": "OpenAI launches an initiative to strengthen democratic oversight of AI in national security, supporting government institutions with tools, training, and expertise.",
-      "date_guess": "2026-08-18",
-      "source": "https://openai.com/index/strengthening-democratic-oversight-in-national-security",
-      "hash": "3412b8e7fc3e5499",
-      "fetched_at": "2026-08-21T15:54:17.742670+00:00"
+      "vendor": "Anthropic",
+      "title": "Making Claude Science easier to use and share",
+      "summary": "Contents How to move existing work Availability Claude Science is moving from a standalone app into Claude on web and desktop, and its core features come with it. Search scientific databases, run hours-long analyses and GPU jobs on your own computing clusters, and turn raw data into reproducible figures. Every figure comes with the code that made it, so you can check how you got there. Moving into Claude also makes Claude Science (opens in new tab) easier to use. On Team and Enterprise plans, yo",
+      "date_guess": "2026-12-15",
+      "source": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share",
+      "hash": "03cfa0fda30f0780",
+      "fetched_at": "2026-12-16T17:28:27.019198+00:00"
     },
     {
       "vendor": "Anthropic",
@@ -3574,6 +3583,6 @@
       "fetched_at": "2026-08-21T15:54:17.871452+00:00"
     }
   ],
-  "last_checked": "2026-12-16T02:31:38.611600+00:00",
+  "last_checked": "2026-12-16T17:28:27.025057+00:00",
   "fetch_warnings": []
 }
