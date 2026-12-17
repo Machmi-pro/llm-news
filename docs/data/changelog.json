@@ -2,6 +2,15 @@
   "entries": [
     {
       "vendor": "OpenAI",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "date_guess": "2026-12-17",
+      "source": "https://openai.com/business/customer-stories/perfectted",
+      "hash": "772b999bb85a7710",
+      "fetched_at": "2026-12-17T13:38:27.681103+00:00"
+    },
+    {
+      "vendor": "OpenAI",
       "title": "How Deutsche Telekom turns conversation into connection",
       "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
       "date_guess": "2026-12-16",
@@ -2692,13 +2701,31 @@
       "fetched_at": "2026-08-21T15:54:17.742634+00:00"
     },
     {
-      "vendor": "OpenAI",
-      "title": "Replit expands access to software creation with GPT-5.6 Luna",
-      "summary": "Replit introduces Free Mode, powered by GPT-5.6 Luna, so anyone can turn ideas into working software without worrying about token costs.",
-      "date_guess": "2026-08-19",
-      "source": "https://openai.com/index/replit",
-      "hash": "75aa21b9a50e2bd7",
-      "fetched_at": "2026-08-21T15:54:17.742646+00:00"
+      "vendor": "Anthropic",
+      "title": "How the Claude Code team uses Artifacts",
+      "summary": "Contents Ask how long an artifact will stay relevant Ephemeral artifacts serve a short-term purpose Living artifacts give people a reason to come back Before you discard an ephemeral artifact, save the prompt or layout Getting started In October, the Claude Code team created and shared a \"Project Tracker\" artifact that held the team's overarching goals, milestones, owners, and rules. That same day, we asked Claude for another artifact, a meeting brief to help us prepare for the first phase of th",
+      "date_guess": "2026-12-16",
+      "source": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
+      "hash": "e6a1ec638eb9ce8f",
+      "fetched_at": "2026-12-17T13:38:27.868371+00:00"
+    },
+    {
+      "vendor": "Anthropic",
+      "title": "Advancing Claude for Microsoft 365",
+      "summary": "Claude for Outlook (opens in new tab) is now generally available on all paid plans, joining Claude for Excel, PowerPoint, and Word (opens in new tab) . We've also redesigned redlining in Word and improved how Claude builds decks in PowerPoint. New in Outlook, Word, and PowerPoint Email and meetings in Outlook. Claude helps you catch up on unread email and draft replies. With this update, you can tell it when a draft doesn't match your writing style, for example, if it's too formal or too long, a",
+      "date_guess": "2026-12-16",
+      "source": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+      "hash": "67e91b702333286e",
+      "fetched_at": "2026-12-17T13:38:27.868479+00:00"
+    },
+    {
+      "vendor": "Anthropic",
+      "title": "Let users sign up and connect to your plugin with their Claude account",
+      "summary": "Contents For plugin developers: reach more Claude users For Claude users: manage fewer logins Getting started Starting today, users can sign up or sign in to supported plugins with their Claude account. Plugins connect Claude to apps and tools. When Claude suggests relevant ones in chat, like a research database for citing sources, new users often need an account first. Now, they can use their Claude account to create one, making it easier to add plugins with fewer logins to manage. For plugin d",
+      "date_guess": "2026-12-16",
+      "source": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+      "hash": "9d13147b6059633e",
+      "fetched_at": "2026-12-17T13:38:27.868547+00:00"
     },
     {
       "vendor": "Anthropic",
@@ -3583,6 +3610,6 @@
       "fetched_at": "2026-08-21T15:54:17.871452+00:00"
     }
   ],
-  "last_checked": "2026-12-16T17:28:27.025057+00:00",
+  "last_checked": "2026-12-17T13:38:27.873800+00:00",
   "fetch_warnings": []
 }
