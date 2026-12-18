@@ -11,6 +11,15 @@
     },
     {
       "vendor": "OpenAI",
+      "title": "Global post-election report",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "date_guess": "2026-12-17",
+      "source": "https://openai.com/index/global-post-election-report",
+      "hash": "5127282688de55de",
+      "fetched_at": "2026-12-18T13:11:15.350830+00:00"
+    },
+    {
+      "vendor": "OpenAI",
       "title": "How Deutsche Telekom turns conversation into connection",
       "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
       "date_guess": "2026-12-16",
@@ -2692,13 +2701,49 @@
       "fetched_at": "2026-08-27T17:50:32.296104+00:00"
     },
     {
-      "vendor": "OpenAI",
-      "title": "Offering Zero Data Retention for frontier models",
-      "summary": "OpenAI reaffirms Zero Data Retention for eligible API customers and previews Private Safety Processing for advanced AI safety without compromising data privacy.",
-      "date_guess": "2026-08-19",
-      "source": "https://openai.com/index/offering-zero-data-retention-for-frontier-models",
-      "hash": "31b014abafcdd922",
-      "fetched_at": "2026-08-21T15:54:17.742634+00:00"
+      "vendor": "Anthropic",
+      "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
+      "summary": "Companies building products on Claude can now offer their eligible customers zero data retention (ZDR) with Enterprise Frontier Safeguards (EFS) , available today in public beta. Your customers can get access to our most capable models, like Claude Fable 5.2, in your products with ZDR and automated safety monitoring to help detect sophisticated misuse. We've been developing EFS with over 100 customers, including a quarter of the Fortune 100. Previously, EFS ZDR only covered a company's internal ",
+      "date_guess": "2026-12-17",
+      "source": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+      "hash": "a0902984a71ff5bc",
+      "fetched_at": "2026-12-18T13:11:15.697582+00:00"
+    },
+    {
+      "vendor": "Anthropic",
+      "title": "How to evaluate new models: four best practices from six teams",
+      "summary": "Contents 1. Build your eval from real work 2. Re-test every effort level when a new model lands 3. Score more than pass or fail 4. Check the eval, not just the model A checklist for your next model eval Public benchmarks are a useful starting place for understanding model capabilities. But as we noted when introducing Claude Opus 5.5 (opens in new tab) , at today’s capability levels, benchmark margins alone can’t tell the whole story. Advanced models are starting to saturate many benchmarks. On ",
+      "date_guess": "2026-12-17",
+      "source": "https://claude.com/resources/articles/how-teams-evaluate-new-models",
+      "hash": "19e67b747ec5fb0c",
+      "fetched_at": "2026-12-18T13:11:15.698157+00:00"
+    },
+    {
+      "vendor": "Anthropic",
+      "title": "How T-Mobile uses Claude to reimagine the customer experience",
+      "summary": "Contents Building better customer experiences starts behind the scenes Building app experiences three times faster with NexCode Cutting the time to identify software issues by more than half with MIRA Transforming how T-Mobile builds technology T-Mobile (opens in new tab) has expanded the use of Claude across its software engineering teams to fundamentally change how it builds technology, bringing new experiences to customers faster, and improving the ones they already rely on. With Claude playi",
+      "date_guess": "2026-12-17",
+      "source": "https://claude.com/resources/articles/how-t-mobile-uses-claude",
+      "hash": "64ccb3b999e07271",
+      "fetched_at": "2026-12-18T13:11:15.698424+00:00"
+    },
+    {
+      "vendor": "Anthropic",
+      "title": "The path to an AI-native SDLC: where and how to start",
+      "summary": "Contents Before you begin: the pre-requisites Step 1: Agree on your overall targets Step 2: Find your bottleneck Step 3: Fix the bottleneck you picked Your reward for all this hard work? A new bottleneck. Acknowledgements Addendum: frequent questions The most popular article on Claude.com, the AI-native SDLC playbook , lays out a comprehensive and practical blueprint for what an enterprise software development lifecycle looks like when each stage (plan, design, build, test, deploy, maintain) is ",
+      "date_guess": "2026-12-17",
+      "source": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+      "hash": "bc7ffa0d948768ab",
+      "fetched_at": "2026-12-18T13:11:15.699507+00:00"
+    },
+    {
+      "vendor": "Anthropic",
+      "title": "Talk instead of type with Claude in more apps and languages",
+      "summary": "Contents Use quick write in almost any app Speak the language you’re most comfortable with Get work done in voice mode Getting started Today, we’re launching quick write in beta in the Claude desktop app. You can use it to talk instead of type in almost any app or website on your computer, or to have Claude write or edit something for you. We’re also launching live translation in beta, which translates out loud between you and someone who speaks another language, and adding more languages to voi",
+      "date_guess": "2026-12-17",
+      "source": "https://claude.com/resources/articles/talk-instead-of-type",
+      "hash": "304390094dd11df6",
+      "fetched_at": "2026-12-18T13:11:15.699695+00:00"
     },
     {
       "vendor": "Anthropic",
@@ -3610,6 +3655,6 @@
       "fetched_at": "2026-08-21T15:54:17.871452+00:00"
     }
   ],
-  "last_checked": "2026-12-17T13:38:27.873800+00:00",
+  "last_checked": "2026-12-18T13:11:15.707046+00:00",
   "fetch_warnings": []
 }
