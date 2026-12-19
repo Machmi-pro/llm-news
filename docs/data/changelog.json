@@ -2,6 +2,69 @@
   "entries": [
     {
       "vendor": "OpenAI",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "date_guess": "2026-12-18",
+      "source": "https://openai.com/index/human-oversight-of-ai-research",
+      "hash": "377af93b3e8c185b",
+      "fetched_at": "2026-12-19T12:38:46.925870+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "date_guess": "2026-12-18",
+      "source": "https://openai.com/index/how-we-built-intelligent-ui",
+      "hash": "696f4fd500d93116",
+      "fetched_at": "2026-12-19T12:38:46.925896+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "date_guess": "2026-12-18",
+      "source": "https://openai.com/index/introducing-gpt-live-1-2",
+      "hash": "f85912808f808416",
+      "fetched_at": "2026-12-19T12:38:46.925908+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "date_guess": "2026-12-18",
+      "source": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "hash": "ae8ae18bff6e2d5b",
+      "fetched_at": "2026-12-19T12:38:46.925917+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "date_guess": "2026-12-18",
+      "source": "https://openai.com/business/customer-stories/qodo",
+      "hash": "6d256a8fbcf2289b",
+      "fetched_at": "2026-12-19T12:38:46.925926+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "title": "Market beyond your means",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "date_guess": "2026-12-18",
+      "source": "https://openai.com/index/market-beyond-your-means",
+      "hash": "8b9c77e1ba5cbc6e",
+      "fetched_at": "2026-12-19T12:38:46.925935+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "title": "From better models to faster inference with Etched",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "date_guess": "2026-12-18",
+      "source": "https://openai.com/index/faster-inference-with-etched",
+      "hash": "15de70285540b6db",
+      "fetched_at": "2026-12-19T12:38:46.925945+00:00"
+    },
+    {
+      "vendor": "OpenAI",
       "title": "PerfectTed is making AI everyone’s advantage",
       "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
       "date_guess": "2026-12-17",
@@ -2638,67 +2701,31 @@
       "fetched_at": "2026-08-26T07:25:47.725195+00:00"
     },
     {
-      "vendor": "OpenAI",
-      "title": "Jalapeño’s first results show industry-leading speed and efficiency in AI inference",
-      "summary": "Jalapeño is a custom inference chip from OpenAI that delivers faster, more power-efficient AI inference, with higher throughput and lower latency for modern models.",
-      "date_guess": "2026-08-25",
-      "source": "https://openai.com/index/jalapeno-first-results",
-      "hash": "51cabc31aa4862dd",
-      "fetched_at": "2026-08-26T07:25:47.725228+00:00"
+      "vendor": "Anthropic",
+      "title": "Seven security projects for defenders to start now",
+      "summary": "Contents 1. Build observability that agents can use 2. Build an evergreen estate map 3. Design infrastructure for resilience and flexibility 4. Shorten vulnerability and patch timelines 5. Require AI security review and threat modeling on every change 6. Plan for faster, overlapping incidents 7. Accelerate the move to post-quantum cryptography Kick these off now In the first post (opens in new tab) in our series Giving defenders the advantage, we covered six steps defenders can take right away t",
+      "date_guess": "2026-12-18",
+      "source": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
+      "hash": "e151ff4aa9445e56",
+      "fetched_at": "2026-12-19T12:38:47.188077+00:00"
     },
     {
-      "vendor": "OpenAI",
-      "title": "Disrupting a new covert influence campaign from Russia",
-      "summary": "OpenAI banned Russia-origin accounts using AI to promote a fake Israel-based think tank and a “sovereignty” index praising Russia and criticizing the West.",
-      "date_guess": "2026-08-25",
-      "source": "https://openai.com/index/disrupting-malicious-uses-of-ai-influence-campaign-russia",
-      "hash": "0c530df49d0d6091",
-      "fetched_at": "2026-08-26T07:25:47.725244+00:00"
+      "vendor": "Anthropic",
+      "title": "Salesforce’s Meir Amiel on why safeguards belong in architecture",
+      "summary": "Contents How do more capable models change what you need from the systems around them? Why did Salesforce work with Anthropic on safeguards for frontier models? What’s different about Enterprise Frontier Safeguards? Why prioritize safeguards right now? What would you tell other security leaders weighing frontier AI right now? What do you want to make possible next? Salesforce connects companies to their customers across sales, service, marketing, commerce, and more. Meir Amiel, the company’s Pre",
+      "date_guess": "2026-12-18",
+      "source": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
+      "hash": "9926054349b77e55",
+      "fetched_at": "2026-12-19T12:38:47.188221+00:00"
     },
     {
-      "vendor": "OpenAI",
-      "title": "Introducing the Admin plugin for ChatGPT Work and Codex",
-      "summary": "Use the Admin plugin for ChatGPT Work and Codex to analyze workspace usage, manage members and permissions, adjust limits, and act on admin requests.",
-      "date_guess": "2026-08-25",
-      "source": "https://openai.com/index/introducing-admin-plugin",
-      "hash": "66dff4bae6df64fa",
-      "fetched_at": "2026-08-26T07:25:47.725255+00:00"
-    },
-    {
-      "vendor": "OpenAI",
-      "title": "Advancing price-performance for developers with GPT‑5.6 in Kiro",
-      "summary": "GPT‑5.6 is now available in Kiro, helping developers plan, build, review, and test software with better price-performance.",
-      "date_guess": "2026-08-24",
-      "source": "https://openai.com/index/gpt-5-6-in-kiro",
-      "hash": "1e974303f50d7178",
-      "fetched_at": "2026-08-25T07:25:27.054087+00:00"
-    },
-    {
-      "vendor": "OpenAI",
-      "title": "Introducing AI Futures",
-      "summary": "Introducing AI Futures, a new OpenAI blog exploring how transformative AI could reshape power, governance, the economy, and individual freedom.",
-      "date_guess": "2026-08-20",
-      "source": "https://openai.com/index/introducing-ai-futures",
-      "hash": "f75bb80a9208e739",
-      "fetched_at": "2026-08-21T15:54:17.742584+00:00"
-    },
-    {
-      "vendor": "OpenAI",
-      "title": "Stampli cuts launch hours by 68% using ChatGPT Work",
-      "summary": "With a fixed deadline and design resources committed elsewhere, Stampli used Codex and ChatGPT Work to compress weeks of launch production into days.",
-      "date_guess": "2026-08-20",
-      "source": "https://openai.com/index/stampli",
-      "hash": "b2b357dba3fbbd86",
-      "fetched_at": "2026-08-21T15:54:17.742616+00:00"
-    },
-    {
-      "vendor": "OpenAI",
-      "title": "Introducing Intelligence Age",
-      "summary": "Introducing Intelligence Age, a new OpenAI blog exploring how transformative AI could reshape power, governance, the economy, and individual freedom.",
-      "date_guess": "2026-08-20",
-      "source": "https://openai.com/index/introducing-ai-futures",
-      "hash": "37f6bbbf234e1934",
-      "fetched_at": "2026-08-27T17:50:32.296104+00:00"
+      "vendor": "Anthropic",
+      "title": "Morgan Stanley works with Claude to investigate financial differences and help fund administration",
+      "summary": "Contents Investigating breaks in finance Applying agents across fund administration When Morgan Stanley (opens in new tab) closes its books each month, finance staff known as controllers trace information across multiple systems to find out why some records don’t match. Morgan Stanley worked with Anthropic to build an AI agent that helps them investigate. The first month it was used, the agent processed 18,000 differences, or breaks as they’re known in finance, across multiple systems to investi",
+      "date_guess": "2026-12-18",
+      "source": "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
+      "hash": "239b3ac78186fb2f",
+      "fetched_at": "2026-12-19T12:38:47.188315+00:00"
     },
     {
       "vendor": "Anthropic",
@@ -3655,6 +3682,6 @@
       "fetched_at": "2026-08-21T15:54:17.871452+00:00"
     }
   ],
-  "last_checked": "2026-12-18T13:11:15.707046+00:00",
+  "last_checked": "2026-12-19T12:38:47.193921+00:00",
   "fetch_warnings": []
 }
