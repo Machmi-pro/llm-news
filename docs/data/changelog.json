@@ -2,6 +2,33 @@
   "entries": [
     {
       "vendor": "OpenAI",
+      "title": "Introducing OpenAI Voyager",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "date_guess": "2026-12-21",
+      "source": "https://openai.com/index/voyager",
+      "hash": "620d522bcdb52f81",
+      "fetched_at": "2026-12-21T15:56:59.585484+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "date_guess": "2026-12-21",
+      "source": "https://openai.com/index/gpt-ada-physics",
+      "hash": "644318ef0d2a960a",
+      "fetched_at": "2026-12-21T15:56:59.585521+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "title": "The next generation of game development",
+      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "date_guess": "2026-12-21",
+      "source": "https://openai.com/index/next-generation-game-development",
+      "hash": "6374ab1023cf3342",
+      "fetched_at": "2026-12-21T15:56:59.585539+00:00"
+    },
+    {
+      "vendor": "OpenAI",
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
       "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
       "date_guess": "2026-12-18",
@@ -2674,33 +2701,6 @@
       "fetched_at": "2026-08-27T17:50:32.295978+00:00"
     },
     {
-      "vendor": "OpenAI",
-      "title": "The Hugging Face incident and the road ahead",
-      "summary": "OpenAI shares findings from the Hugging Face security incident and the steps we’re taking to strengthen AI model security, monitoring, and alignment.",
-      "date_guess": "2026-08-26",
-      "source": "https://openai.com/index/hugging-face-incident-and-the-road-ahead",
-      "hash": "c46bd98cf61003ed",
-      "fetched_at": "2026-08-27T17:50:32.295995+00:00"
-    },
-    {
-      "vendor": "OpenAI",
-      "title": "How loveholidays is making everyone a builder with Codex",
-      "summary": "Discover how loveholidays uses OpenAI Codex to make software development accessible across the business, helping teams turn ideas into products faster.",
-      "date_guess": "2026-08-26",
-      "source": "https://openai.com/index/loveholidays",
-      "hash": "21b188b8fe36e80a",
-      "fetched_at": "2026-08-27T17:50:32.296010+00:00"
-    },
-    {
-      "vendor": "OpenAI",
-      "title": "The full stack behind abundant intelligence",
-      "summary": "OpenAI CFO Sarah Friar explains how advances across chips, compute, models, and products compound to deliver more useful intelligence at greater scale and lower cost.",
-      "date_guess": "2026-08-25",
-      "source": "https://openai.com/index/the-full-stack-behind-abundant-intelligence",
-      "hash": "4e15198e837d601c",
-      "fetched_at": "2026-08-26T07:25:47.725195+00:00"
-    },
-    {
       "vendor": "Anthropic",
       "title": "Seven security projects for defenders to start now",
       "summary": "Contents 1. Build observability that agents can use 2. Build an evergreen estate map 3. Design infrastructure for resilience and flexibility 4. Shorten vulnerability and patch timelines 5. Require AI security review and threat modeling on every change 6. Plan for faster, overlapping incidents 7. Accelerate the move to post-quantum cryptography Kick these off now In the first post (opens in new tab) in our series Giving defenders the advantage, we covered six steps defenders can take right away t",
@@ -3682,6 +3682,6 @@
       "fetched_at": "2026-08-21T15:54:17.871452+00:00"
     }
   ],
-  "last_checked": "2026-12-20T12:44:48.148776+00:00",
+  "last_checked": "2026-12-21T15:56:59.825533+00:00",
   "fetch_warnings": []
 }
