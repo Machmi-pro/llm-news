@@ -280,7 +280,7 @@
         "vision": 0.6
       },
       "pricing": {
-        "provider_name": "Anthropic",
+        "provider_name": "DeepInfra",
         "input_price_per_m": 1.0,
         "output_price_per_m": 5.0
       },
@@ -531,7 +531,7 @@
         "vision": 0.7
       },
       "pricing": {
-        "provider_name": "DeepInfra",
+        "provider_name": "Anthropic",
         "input_price_per_m": 5.0,
         "output_price_per_m": 25.0
       },
@@ -593,7 +593,7 @@
         "vision": 0.7
       },
       "pricing": {
-        "provider_name": "DeepInfra",
+        "provider_name": "Anthropic",
         "input_price_per_m": 5.0,
         "output_price_per_m": 25.0
       },
@@ -2394,6 +2394,6 @@
       "source": "https://llm-stats.com (API v1/models)"
     }
   ],
-  "last_updated": "2026-12-15T01:00:02.865347+00:00",
+  "last_updated": "2026-12-21T14:37:37.467641+00:00",
   "fetch_warnings": []
 }
