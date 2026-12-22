@@ -29,6 +29,24 @@
     },
     {
       "vendor": "OpenAI",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "date_guess": "2026-12-21",
+      "source": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "hash": "f1f6638a061c2928",
+      "fetched_at": "2026-12-22T14:29:01.910849+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "date_guess": "2026-12-21",
+      "source": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "hash": "a3b787025c765d46",
+      "fetched_at": "2026-12-22T14:29:01.910873+00:00"
+    },
+    {
+      "vendor": "OpenAI",
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
       "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
       "date_guess": "2026-12-18",
@@ -278,6 +296,15 @@
       "source": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
       "hash": "f58afbdc03edc611",
       "fetched_at": "2026-12-10T23:19:40.751736+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "title": "Firmware Vulnerability Research With Codex",
+      "summary": "Learn how security teams use Codex to inspect firmware binaries, trace reachable attack paths, and validate findings on devices they’re authorized to test.",
+      "date_guess": "2026-12-10",
+      "source": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+      "hash": "3ad32f0f8e21cbec",
+      "fetched_at": "2026-12-22T14:29:01.911366+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -2674,31 +2701,13 @@
       "fetched_at": "2026-08-27T17:50:32.295893+00:00"
     },
     {
-      "vendor": "OpenAI",
-      "title": "Expanding OpenAI’s presence in Brazil",
-      "summary": "OpenAI is expanding its presence in Brazil, deepening engagement with developers, businesses, and communities to support AI adoption across the country.",
-      "date_guess": "2026-08-27",
-      "source": "https://openai.com/index/expanding-our-presence-in-brazil",
-      "hash": "49d020114182e1b9",
-      "fetched_at": "2026-08-27T17:50:32.295937+00:00"
-    },
-    {
-      "vendor": "OpenAI",
-      "title": "Bringing ChatGPT for Teachers to more U.S. school districts",
-      "summary": "ChatGPT for Teachers is expanding to 55 U.S. school systems, bringing secure AI tools, training, and support to over 100,000 more educators and staff.",
-      "date_guess": "2026-08-26",
-      "source": "https://openai.com/index/bringing-chatgpt-for-teachers-to-more-us-school-districts",
-      "hash": "ba449cc16f889912",
-      "fetched_at": "2026-08-27T17:50:32.295956+00:00"
-    },
-    {
-      "vendor": "OpenAI",
-      "title": "Learning never stops: How AI makes learning continuous",
-      "summary": "OpenAI’s new report explores how students and educators use ChatGPT to make learning more continuous, with support that extends beyond the classroom.",
-      "date_guess": "2026-08-26",
-      "source": "https://openai.com/index/learning-never-stops",
-      "hash": "e5527982ae293fcc",
-      "fetched_at": "2026-08-27T17:50:32.295978+00:00"
+      "vendor": "Anthropic",
+      "title": "Turn ideas into physical objects with Claude 3D Builds",
+      "summary": "Contents Design it, try it, build it Getting started Today, we’re launching Claude 3D Builds (opens in new tab) , a new type of artifact for designing 3D objects with Claude. Describe what you want to make, like custom storage or toys that move on their own, and Claude builds a 3D model. Refine the model with Claude, then export it to 3D print or build yourself. You don’t need any experience with computer-aided design (CAD) to get started. This is an early look at how Claude can help you enginee",
+      "date_guess": "2026-12-21",
+      "source": "https://claude.com/resources/articles/claude-3d-builds",
+      "hash": "574ebea1bc957d7a",
+      "fetched_at": "2026-12-22T14:29:02.147477+00:00"
     },
     {
       "vendor": "Anthropic",
@@ -3682,6 +3691,6 @@
       "fetched_at": "2026-08-21T15:54:17.871452+00:00"
     }
   ],
-  "last_checked": "2026-12-21T15:56:59.825533+00:00",
+  "last_checked": "2026-12-22T14:29:02.157727+00:00",
   "fetch_warnings": []
 }
