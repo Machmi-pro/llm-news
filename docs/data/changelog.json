@@ -2,6 +2,33 @@
   "entries": [
     {
       "vendor": "OpenAI",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "date_guess": "2026-12-22",
+      "source": "https://openai.com/index/chatgpt-financial-services-updates",
+      "hash": "dbbbb5dbc17f647f",
+      "fetched_at": "2026-12-23T14:11:58.054002+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "date_guess": "2026-12-22",
+      "source": "https://openai.com/index/openai-safety-cases-update",
+      "hash": "42aed2e99cad9413",
+      "fetched_at": "2026-12-23T14:11:58.054037+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "title": "Opening an OpenAI Office in Canada",
+      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "date_guess": "2026-12-22",
+      "source": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "hash": "484fb3280cd1cdb5",
+      "fetched_at": "2026-12-23T14:11:58.054048+00:00"
+    },
+    {
+      "vendor": "OpenAI",
       "title": "Introducing OpenAI Voyager",
       "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
       "date_guess": "2026-12-21",
@@ -2674,33 +2701,6 @@
       "fetched_at": "2026-09-01T11:54:25.253506+00:00"
     },
     {
-      "vendor": "OpenAI",
-      "title": "Supporting Thailand’s next generation of AI startups",
-      "summary": "OpenAI and Thailand’s MHESI launch an eight-week accelerator helping 10 health, wellness, and education startups turn AI prototypes into trusted products.",
-      "date_guess": "2026-08-28",
-      "source": "https://openai.com/index/supporting-next-generation-ai-startups-thailand",
-      "hash": "f45d644d87c84864",
-      "fetched_at": "2026-08-28T18:55:24.468727+00:00"
-    },
-    {
-      "vendor": "OpenAI",
-      "title": "Our decision on Cursor following its acquisition by SpaceX",
-      "summary": "Our decision to wind down our contract providing OpenAI models to Cursor following its acquisition by SpaceX.",
-      "date_guess": "2026-08-28",
-      "source": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex",
-      "hash": "da23ddf629f3f7f6",
-      "fetched_at": "2026-08-29T12:47:08.158677+00:00"
-    },
-    {
-      "vendor": "OpenAI",
-      "title": "Better answers, broader thinking: What students gain from ChatGPT and critical-thinking training",
-      "summary": "A randomized study of more than 1,000 students examines ChatGPT, critical thinking, originality, and student performance on a real-world university assignment.",
-      "date_guess": "2026-08-27",
-      "source": "https://openai.com/index/what-students-gain-from-chatgpt-critical-thinking-training",
-      "hash": "f3a04b9b6d4afba8",
-      "fetched_at": "2026-08-27T17:50:32.295893+00:00"
-    },
-    {
       "vendor": "Anthropic",
       "title": "Turn ideas into physical objects with Claude 3D Builds",
       "summary": "Contents Design it, try it, build it Getting started Today, we’re launching Claude 3D Builds (opens in new tab) , a new type of artifact for designing 3D objects with Claude. Describe what you want to make, like custom storage or toys that move on their own, and Claude builds a 3D model. Refine the model with Claude, then export it to 3D print or build yourself. You don’t need any experience with computer-aided design (CAD) to get started. This is an early look at how Claude can help you enginee",
@@ -3691,6 +3691,6 @@
       "fetched_at": "2026-08-21T15:54:17.871452+00:00"
     }
   ],
-  "last_checked": "2026-12-22T14:29:02.157727+00:00",
+  "last_checked": "2026-12-23T14:11:58.344452+00:00",
   "fetch_warnings": []
 }
