@@ -2,6 +2,24 @@
   "entries": [
     {
       "vendor": "OpenAI",
+      "title": "Animating worlds",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "date_guess": "2026-12-23",
+      "source": "https://openai.com/index/animating-worlds",
+      "hash": "e89d755f489d317b",
+      "fetched_at": "2026-12-24T14:13:52.724261+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "title": "A Sonnet for Another Machine",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "date_guess": "2026-12-23",
+      "source": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "hash": "0ed5eb3b052dc375",
+      "fetched_at": "2026-12-24T14:13:52.724293+00:00"
+    },
+    {
+      "vendor": "OpenAI",
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
       "date_guess": "2026-12-22",
@@ -2683,24 +2701,6 @@
       "fetched_at": "2026-08-31T14:17:28.426568+00:00"
     },
     {
-      "vendor": "OpenAI",
-      "title": "OpenAI supports California’s bill to advance youth AI safety",
-      "summary": "OpenAI supports California SB 1119, advancing strong, age-appropriate AI safeguards for teens while preserving opportunities to learn, create, and explore.",
-      "date_guess": "2026-08-31",
-      "source": "https://openai.com/index/supporting-california-bill-advance-ai-youth-safety",
-      "hash": "ecc9ae4948d26659",
-      "fetched_at": "2026-09-01T11:54:25.253477+00:00"
-    },
-    {
-      "vendor": "OpenAI",
-      "title": "Polimill builds Japan's next-generation public AI infrastructure",
-      "summary": "Polimill uses OpenAI GPT models and Codex to help municipalities search and use administrative knowledge while accelerating development.",
-      "date_guess": "2026-08-31",
-      "source": "https://openai.com/index/polimill",
-      "hash": "fdedfb79926e37cc",
-      "fetched_at": "2026-09-01T11:54:25.253506+00:00"
-    },
-    {
       "vendor": "Anthropic",
       "title": "Turn ideas into physical objects with Claude 3D Builds",
       "summary": "Contents Design it, try it, build it Getting started Today, we’re launching Claude 3D Builds (opens in new tab) , a new type of artifact for designing 3D objects with Claude. Describe what you want to make, like custom storage or toys that move on their own, and Claude builds a 3D model. Refine the model with Claude, then export it to 3D print or build yourself. You don’t need any experience with computer-aided design (CAD) to get started. This is an early look at how Claude can help you enginee",
@@ -3691,6 +3691,6 @@
       "fetched_at": "2026-08-21T15:54:17.871452+00:00"
     }
   ],
-  "last_checked": "2026-12-23T14:11:58.344452+00:00",
+  "last_checked": "2026-12-24T14:13:52.942156+00:00",
   "fetch_warnings": []
 }
