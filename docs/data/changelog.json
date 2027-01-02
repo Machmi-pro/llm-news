@@ -2711,6 +2711,15 @@
     },
     {
       "vendor": "Anthropic",
+      "title": "Getting the most out of Opus 5.6",
+      "summary": "We just launched Opus 5.6! It's our newest Opus model, and after using Opus 5.5, I've noticed the difference pretty quickly. It can read drawings and screenshots more reliably, it's much better at anything visual (3D scenes, animation, games), and it's more precise with a mouse. As an example, we asked both models to make a short video of a dinosaur. FIG A A triceratops breaks its stride on a forest path and stares into the camera. Both models were given the same prompts, plus about 40 feedback ",
+      "date_guess": "2026-12-21",
+      "source": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/",
+      "hash": "f97031832faed2bf",
+      "fetched_at": "2027-01-02T13:58:04.878758+00:00"
+    },
+    {
+      "vendor": "Anthropic",
       "title": "Seven security projects for defenders to start now",
       "summary": "Contents 1. Build observability that agents can use 2. Build an evergreen estate map 3. Design infrastructure for resilience and flexibility 4. Shorten vulnerability and patch timelines 5. Require AI security review and threat modeling on every change 6. Plan for faster, overlapping incidents 7. Accelerate the move to post-quantum cryptography Kick these off now In the first post (opens in new tab) in our series Giving defenders the advantage, we covered six steps defenders can take right away t",
       "date_guess": "2026-12-18",
@@ -2807,6 +2816,15 @@
       "source": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
       "hash": "9d13147b6059633e",
       "fetched_at": "2026-12-17T13:38:27.868547+00:00"
+    },
+    {
+      "vendor": "Anthropic",
+      "title": "Rethinking Claude Code best practices",
+      "summary": "Our best practices for Claude Code have shifted a lot this year. They used to be about the prompt ; you wanted to make sure that you were prompting the model in the right way, and giving it enough context to work with. Now they're a lot more about your setup . Models have gotten really good at understanding our intent and running for hours at a time, so now you want to make sure that your long-running sessions run in a secure way and that you end up with high-quality code that passes your own ve",
+      "date_guess": "2026-12-16",
+      "source": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+      "hash": "fd3bc234771b5c44",
+      "fetched_at": "2027-01-02T13:58:04.885729+00:00"
     },
     {
       "vendor": "Anthropic",
@@ -2927,6 +2945,24 @@
     },
     {
       "vendor": "Anthropic",
+      "title": "Our PRs doubled every 45 days. Here's how code review kept up.",
+      "summary": "EARLIER THIS YEAR, WE HAD A PROBLEM We were opening PRs faster than we could clear them. Changes were piling up. Merged changes a week grew more than 12x in 23 weeks Web and desktop, mobile and CLI repos together, by week, 2026 Bar chart of merged changes per week across the web and desktop, mobile and CLI repos, from the week of June 1 to the week of November 9, 2026. The weeks of June and July stay between about 2,600 and 4,100. From August the bars climb almost every week, from 4,558 to 30,32",
+      "date_guess": "2026-12-08",
+      "source": "https://claude.dev/blog/our-prs-doubled-every-45-days/",
+      "hash": "8245dc39e5385a22",
+      "fetched_at": "2027-01-02T13:58:04.890344+00:00"
+    },
+    {
+      "vendor": "Anthropic",
+      "title": "Unhobbling agent harnesses",
+      "summary": "Agent harnesses need to balance adding structure with getting out of Claude’s way . Harness engineering often involves adding structure , such as prescriptive instructions, to patch model limitations or fix observed agent failures. But, as Claude gets more capable, it’s important to get out of Claude’s way by removing structure that is no longer helpful (Figure 1). This article identifies several harness anti-patterns that hobble frontier models. We also share two commands, harness-audit and pro",
+      "date_guess": "2026-12-08",
+      "source": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+      "hash": "2032632978e640c2",
+      "fetched_at": "2027-01-02T13:58:04.890912+00:00"
+    },
+    {
+      "vendor": "Anthropic",
       "title": "How Anthropic's engineers turn ideas into AI agents",
       "summary": "Contents Phase 1: Prioritize Phase 2: Discover and design Phase 3: Build, evaluate, and prove it in production Phase 4: Go live Phase 5: Sustain A repeatable process is as valuable an output as the agent Additional resources Acknowledgements In our Notes from the Field series, Anthropic forward deployed engineers and technical deployment leads share best practices from real customer deployments. In this article, we share the process we run with customers to take a single agent from an idea to pr",
       "date_guess": "2026-12-07",
@@ -3005,6 +3041,15 @@
       "source": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
       "hash": "ee5217dd7978ac1d",
       "fetched_at": "2026-11-29T15:46:12.439814+00:00"
+    },
+    {
+      "vendor": "Anthropic",
+      "title": "A practical guide to shipping with Claude Code",
+      "summary": "When you open a pull request, there's usually a bunch of follow-up work to be done: CI fails A review comes back with six comments A main merge creates a conflict They're all tiny little tasks, but each one takes you off your focus work. On the Claude Code team, an agent commonly does this follow-up work. For example, it can pick up an issue a reviewer found, so when the author gets back, the PR has already been updated once. In my experience this is a more productive and enjoyable way to code. ",
+      "date_guess": "2026-11-24",
+      "source": "https://claude.dev/blog/the-work-after-you-open-a-pr/",
+      "hash": "c0c542858ed5f2c3",
+      "fetched_at": "2027-01-02T13:58:04.894192+00:00"
     },
     {
       "vendor": "Anthropic",
@@ -3691,6 +3736,6 @@
       "fetched_at": "2026-08-21T15:54:17.871452+00:00"
     }
   ],
-  "last_checked": "2027-01-01T15:15:00.658241+00:00",
+  "last_checked": "2027-01-02T13:58:04.897563+00:00",
   "fetch_warnings": []
 }
